@@ -1,0 +1,6 @@
+@charset "UTF-8";
+
+.completed-task {
+    text-decoration: line-through;
+    color: gray; /* お好みで色を変えることもできます */
+}
